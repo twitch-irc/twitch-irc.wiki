@@ -1,25 +1,9 @@
-Depending on your needs, you have the choice to create the files by yourself, or save time using the generator. If you decide to create your own files, please follow the directives below.
-
-## Without the Generator
-
-All the files created in your events directory will be loaded automatically when your bot is loading.
-
-**Example** - events\custom_file.js
+This is how you should call any of the events below:
 
 ```javascript
-module.exports = function(client) {
-    client.addListener('event_name', function (params, here) {
-        // Do your stuff.
-    });
-};
-```
-
-## With the Generator
-
-Generate one of the following events by typing:
-
-```bash
-$ yo twitch-irc event:<event name>
+client.addListener('event_name', function (params, here) {
+    // Do your stuff.
+});
 ```
 
 ## Events
