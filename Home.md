@@ -24,7 +24,7 @@ $ npm install -g twitch-irc
 
 ``connection``:
 - ``retries``: {_Integer_} Maximum retries when trying to connect to server.
-- ``reconnect``: {_Boolean_} Reconnect to server upon disconnection. (Default is true)
+- ``reconnect``: {_Boolean_} Reconnect to server upon disconnection.
 - ``preferredServer``: {_String_} Connect to the specified server instead. (Optional)
 - ``preferredPort``: {_Integer_} Port of the preferred server.
 - ``serverType``: {_String_} Connect to a random server type. Types are chat, events and groups. (Default is chat)
