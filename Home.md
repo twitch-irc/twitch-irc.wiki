@@ -18,12 +18,12 @@ $ npm install -g twitch-irc
 
 ``options``:
 - ``debug``: {_Boolean_} Show debug messages in the console. (Default is false)
-- ``debugIgnore``: {_Array_} Ignore some events when debugging. (Default is empty)
+- ``debugIgnore``: {_Array_} Ignore some events when debugging.
 - ``logging``: {_Boolean_} Logs the console to file. (Default is false)
 - ``tc``: {_Integer_} Your TWITCHCLIENT number. (Default is 3)
 
 ``connection``:
-- ``retries``: {_Integer_} Maximum retries when trying to connect to server. (Default is -1 for infinite)
+- ``retries``: {_Integer_} Maximum retries when trying to connect to server.
 - ``reconnect``: {_Boolean_} Reconnect to server when disconnected. (Default is true)
 - ``preferredServer``: {_String_} Connect to the specified server instead. (Optional)
 - ``preferredPort``: {_Integer_} Port of the preferred server.
