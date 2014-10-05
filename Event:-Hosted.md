@@ -19,4 +19,4 @@ client.addListener "hosted", (channel, username, viewers) ->
 ```
 
 **You may also want to read this**
-- [Informations returned by the user object](https://github.com/Schmoopiie/generator-twitch-irc/wiki/User-object)
+- [Informations returned by the user object](https://github.com/Schmoopiie/twitch-irc/wiki/User-object)
