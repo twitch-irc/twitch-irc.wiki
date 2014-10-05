@@ -8,7 +8,7 @@ client.addListener('event_name', function (params, here) {
 
 ## Events
 
-List of available events. Click on the event name for more informations and to know how to use it. If you are using the generator, all you need is the event name.
+List of available events. Click on the event name for more informations and to know how to use it.
 
 Name | Description
 :----|:----
