@@ -14,7 +14,6 @@ client.addListener('chat', function (channel, user, message) {
 ```
 **Coffeescript**
 ```coffeescript
-module.exports = (client) ->
 client.addListener "chat", (channel, user, message) ->
   # Do your stuff.
 ```
