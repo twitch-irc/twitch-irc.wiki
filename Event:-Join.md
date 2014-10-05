@@ -16,6 +16,3 @@ client.addListener('join', function (channel, username) {
 client.addListener "join", (channel, username) ->
   # Do your stuff.
 ```
-
-**You may also want to read this**
-- [Informations returned by the user object](https://github.com/Schmoopiie/twitch-irc/wiki/User-object)
