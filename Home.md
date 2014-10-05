@@ -17,23 +17,23 @@ $ npm install -g twitch-irc
 ## Configuration
 
 ``options``:
-- ``debug``: {_Boolean_} Show debug messages in the console. (Default is false)
-- ``debugIgnore``: {_Array_} Ignore some events when debugging.
-- ``logging``: {_Boolean_} Logs the console to file. (Default is false)
-- ``tc``: {_Integer_} Your TWITCHCLIENT number. (Default is 3)
+- ``debug``: {Boolean} Show debug messages in the console. (Default is false)
+- ``debugIgnore``: {Array} Ignore some events when debugging.
+- ``logging``: {Boolean} Logs the console to file. (Default is false)
+- ``tc``: {Integer} Your TWITCHCLIENT number. (Default is 3)
 
 ``connection``:
-- ``retries``: {_Integer_} Maximum retries when trying to connect to server.
-- ``reconnect``: {_Boolean_} Reconnect to server upon disconnection.
-- ``preferredServer``: {_String_} Connect to the specified server instead. (Optional)
-- ``preferredPort``: {_Integer_} Port of the preferred server.
-- ``serverType``: {_String_} Connect to a random server type. Types are chat, events and groups. (Default is chat)
+- ``retries``: {Integer} Maximum retries when trying to connect to server.
+- ``reconnect``: {Boolean} Reconnect to server upon disconnection.
+- ``preferredServer``: {String} Connect to the specified server instead. (Optional)
+- ``preferredPort``: {Integer} Port of the preferred server.
+- ``serverType``: {String} Connect to a random server type. Types are chat, events and groups. (Default is chat)
 
 ``identity``:
-- ``username``: {_String_} Username of your bot. (Optional)
-- ``passpord``: {_String_} OAuth password of your bot. Use http://twitchapps.com/tmi/ to generate one.
+- ``username``: {String} Username of your bot. (Optional)
+- ``passpord``: {String} OAuth password of your bot. Use http://twitchapps.com/tmi/ to generate one.
 
-``channels``: {_Array_} List of channels to join when connected to server. (Default is empty)
+``channels``: {Array} List of channels to join when connected to server. (Default is empty)
 
 ## How it works
 
