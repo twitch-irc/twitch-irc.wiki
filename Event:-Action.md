@@ -23,5 +23,4 @@ module.exports = (client) ->
 ```
 
 **You may also want to read this**
-- [Generate an event using the generator](https://github.com/Schmoopiie/twitch-irc/wiki/Events#with-the-generator)
 - [Informations returned by the user object](https://github.com/Schmoopiie/twitch-irc/wiki/User-object)
