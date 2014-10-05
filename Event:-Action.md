@@ -8,18 +8,14 @@ Received action message on a channel. (/me &lt;message&gt;)
 ```
 **Javascript**
 ```javascript
-module.exports = function(client) {
-    client.addListener('action', function (channel, user, message) {
-        // Do your stuff.
-    });
-};
+client.addListener('action', function (channel, user, message) {
+    // Do your stuff.
+});
 ```
 **Coffeescript**
 ```coffeescript
-module.exports = (client) ->
-  client.addListener "action", (channel, user, message) ->
-    # Do your stuff.
-  return
+client.addListener "action", (channel, user, message) ->
+  # Do your stuff.
 ```
 
 **You may also want to read this**
