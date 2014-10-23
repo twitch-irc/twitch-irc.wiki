@@ -58,3 +58,4 @@
  - [twitchnotify](https://github.com/Schmoopiie/twitch-irc/wiki/Event:-Twitchnotify)
  - [unhost](https://github.com/Schmoopiie/twitch-irc/wiki/Event:-Unhost)
  - [usercolor](https://github.com/Schmoopiie/twitch-irc/wiki/Event:-Usercolor)
+- [Changelogs](https://github.com/Schmoopiie/twitch-irc/wiki/Changelogs)
