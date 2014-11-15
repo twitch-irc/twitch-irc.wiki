@@ -4,16 +4,16 @@ Channels serve as the home location for a user's content. Channels have a stream
 
 | Endpoint | Description |
 | ---- | --------------- |
-| [api.channels.get.channel](./Twitch-API:-Channels#apichannelsgetchannel) | Get channel object |
-| [api.channels.get.editors](./Twitch-API:-Channels#apichannelsgeteditors) | Get channel's list of editors |
-| [api.channels.get.videos](./Twitch-API:-Channels#apichannelsgetvideos) | Get channel's list of videos |
-| [api.channels.get.follows](./Twitch-API:-Channels#apichannelsgetfollows) | Get channel's list of following users |
-| [api.channels.get.teams](./Twitch-API:-Channels#apichannelsgetteams) | Get list of teams channel belongs to |
-| [api.channels.put.channel](./Twitch-API:-Channels#apichannelsputchannel) | Update channel object |
-| [api.channels.delete.streamkey](./Twitch-API:-Channels#apichannelsdeletestreamkey) | Reset channel's stream key |
-| [api.channels.post.commercial](./Twitch-API:-Channels#apichannelspostcommercial) | Start a commercial on channel |
+| [client.api.channels.get.channel](./Twitch-API:-Channels#clientapichannelsgetchannel) | Get channel object |
+| [client.api.channels.get.editors](./Twitch-API:-Channels#clientapichannelsgeteditors) | Get channel's list of editors |
+| [client.api.channels.get.videos](./Twitch-API:-Channels#clientapichannelsgetvideos) | Get channel's list of videos |
+| [client.api.channels.get.follows](./Twitch-API:-Channels#clientapichannelsgetfollows) | Get channel's list of following users |
+| [client.api.channels.get.teams](./Twitch-API:-Channels#clientapichannelsgetteams) | Get list of teams channel belongs to |
+| [client.api.channels.put.channel](./Twitch-API:-Channels#clientapichannelsputchannel) | Update channel object |
+| [client.api.channels.delete.streamkey](./Twitch-API:-Channels#clientapichannelsdeletestreamkey) | Reset channel's stream key |
+| [client.api.channels.post.commercial](./Twitch-API:-Channels#clientapichannelspostcommercial) | Start a commercial on channel |
 
-## api.channels.get.channel
+## client.api.channels.get.channel
 
 Returns a channel object of authenticated user. Channel object includes stream key.
 
@@ -73,7 +73,7 @@ client.api.channels.get.channel('test_user1').then(function (result) {
 }
 ```
 
-## api.channels.get.editors
+## client.api.channels.get.editors
 
 Returns a list of user objects who are editors of `:channel`.
 
@@ -114,7 +114,7 @@ client.api.channels.get.editors('test_user1').then(function (result) {
 }
 ```
 
-## api.channels.get.videos
+## client.api.channels.get.videos
 
 Returns an list of videos ordered by time of creation, starting with the most recent from `:channel`.
 
@@ -205,7 +205,7 @@ client.api.channels.get.videos('vanillatv', 10, 0).then(function (result) {
 }
 ```
 
-## api.channels.get.follows
+## client.api.channels.get.follows
 
 Returns a list of follow objects.
 
@@ -285,7 +285,7 @@ client.api.channels.get.follows('test_user1', 25, 0, 'desc').then(function (resu
 }
 ```
 
-## api.channels.get.teams
+## client.api.channels.get.teams
 
 Returns a list of team objects `:channel` belongs to.
 
@@ -326,7 +326,7 @@ client.api.channels.get.teams('test_user1').then(function (result) {
 }
 ```
 
-## api.channels.put.channel
+## client.api.channels.put.channel
 
 Update channel's status or game.
 
@@ -434,7 +434,7 @@ client.api.channels.put.channel('test_user1', data).then(function (result) {
 }
 ```
 
-## api.channels.delete.streamkey
+## client.api.channels.delete.streamkey
 
 Resets channel's stream key.
 
