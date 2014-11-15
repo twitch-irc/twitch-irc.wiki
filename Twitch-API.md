@@ -21,6 +21,7 @@ var irc = require('twitch-irc');
 // Calling a new client..
 var client = new irc.client({
     options: {
+        database: './data',
         debug: true,
         debugIgnore: ['ping', 'chat', 'action'],
         logging: false,
