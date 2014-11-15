@@ -365,18 +365,6 @@ Update channel's status or game.
     </tbody>
 </table>
 
-JSON parameters specifying the properties to change. These should be under a `channel` object:
-
-```json
-{
-  "channel": {
-    "status": "Playing cool new game!",
-    "game": "Diablo",
-    "delay": 0
-    }
-}
-```
-
 ### Example Request
 
 ```javascript
