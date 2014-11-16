@@ -4,17 +4,18 @@ Chat is where Twitch users can interact with each other while watching a stream.
 
 | Endpoint | Description |
 | ---- | --------------- |
-| [client.api.chat.endpoints](./Twitch-API:-Chat#clientapichatendpoints) | Get links object to other chat endpoints |
+| [client.api.chat.badges](./Twitch-API:-Chat#clientapichatbadges) | Get list of every badges for a chat |
 | [client.api.chat.emoticons](./Twitch-API:-Chat#clientapichatemoticons) | Get list of every emoticon object |
+| [client.api.chat.endpoints](./Twitch-API:-Chat#clientapichatendpoints) | Get links object to other chat endpoints |
 
-## client.api.chat.endpoints
+## client.api.chat.badges
 
-Returns a links object to all other chat endpoints.
+Returns a list of all badges for a chat.
 
 ### Example Request
 
 ```javascript
-client.api.chat.endpoints('kraken_test_user').then(function (result) {
+client.api.chat.badges('test_user1').then(function (result) {
     console.log(result);
 }, function (err) {
     console.log(err);
@@ -24,12 +25,36 @@ client.api.chat.endpoints('kraken_test_user').then(function (result) {
 ### Example Response
 
 ```json
-{
-  "_links": {
-    "self": "https://api.twitch.tv/kraken/chat/kraken_test_user",
-    "emoticons":"https://api.twitch.tv/kraken/chat/kraken_test_user/emoticons",
-    "badges": "https://api.twitch.tv/kraken/chat/kraken_test_user/badges"
-  }
+{  
+   "admin":{  
+      "alpha":"http://chat-badges.s3.amazonaws.com/admin-alpha.png",
+      "image":"http://chat-badges.s3.amazonaws.com/admin.png",
+      "svg":"http://chat-badges.s3.amazonaws.com/admin.svg"
+   },
+   "broadcaster":{  
+      "alpha":"http://chat-badges.s3.amazonaws.com/broadcaster-alpha.png",
+      "image":"http://chat-badges.s3.amazonaws.com/broadcaster.png",
+      "svg":"http://chat-badges.s3.amazonaws.com/broadcaster.svg"
+   },
+   "mod":{  
+      "alpha":"http://chat-badges.s3.amazonaws.com/mod-alpha.png",
+      "image":"http://chat-badges.s3.amazonaws.com/mod.png",
+      "svg":"http://chat-badges.s3.amazonaws.com/mod.svg"
+   },
+   "staff":{  
+      "alpha":"http://chat-badges.s3.amazonaws.com/staff-alpha.png",
+      "image":"http://chat-badges.s3.amazonaws.com/staff.png",
+      "svg":"http://chat-badges.s3.amazonaws.com/staff.svg"
+   },
+   "turbo":{  
+      "alpha":"http://chat-badges.s3.amazonaws.com/turbo-alpha.png",
+      "image":"http://chat-badges.s3.amazonaws.com/turbo.png",
+      "svg":"http://chat-badges.s3.amazonaws.com/turbo.svg"
+   },
+   "subscriber":null,
+   "_links":{  
+      "self":"https://api.twitch.tv/kraken/chat/test_user1/badges"
+   }
 }
 ```
 
@@ -74,5 +99,31 @@ client.api.chat.emoticons().then(function (result) {
     },
     ...
   ]
+}
+```
+
+## client.api.chat.endpoints
+
+Returns a links object to all other chat endpoints.
+
+### Example Request
+
+```javascript
+client.api.chat.endpoints('kraken_test_user').then(function (result) {
+    console.log(result);
+}, function (err) {
+    console.log(err);
+});
+```
+
+### Example Response
+
+```json
+{
+  "_links": {
+    "self": "https://api.twitch.tv/kraken/chat/kraken_test_user",
+    "emoticons":"https://api.twitch.tv/kraken/chat/kraken_test_user/emoticons",
+    "badges": "https://api.twitch.tv/kraken/chat/kraken_test_user/badges"
+  }
 }
 ```
