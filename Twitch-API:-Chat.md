@@ -4,17 +4,17 @@ Chat is where Twitch users can interact with each other while watching a stream.
 
 | Endpoint | Description |
 | ---- | --------------- |
-| [client.api.chat.chat](./Twitch-API:-Chat#clientapichatchat) | Get links object to other chat endpoints |
+| [client.api.chat.endpoints](./Twitch-API:-Chat#clientapichatendpoints) | Get links object to other chat endpoints |
 | [client.api.chat.emoticons](./Twitch-API:-Chat#clientapichatemoticons) | Get list of every emoticon object |
 
-## client.api.chat.chat
+## client.api.chat.endpoints
 
 Returns a links object to all other chat endpoints.
 
 ### Example Request
 
 ```javascript
-client.api.chat.chat('kraken_test_user').then(function (result) {
+client.api.chat.endpoints('kraken_test_user').then(function (result) {
     console.log(result);
 }, function (err) {
     console.log(err);
