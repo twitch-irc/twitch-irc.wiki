@@ -5,9 +5,45 @@ Chat is where Twitch users can interact with each other while watching a stream.
 | Endpoint | Description |
 | ---- | --------------- |
 | [client.api.chat.badges](./Twitch-API:-Chat#clientapichatbadges) | Get list of every badges for a chat |
+| [client.api.chat.chatters](./Twitch-API:-Chat#clientapichatchatters) | Get list of users logged into chat |
 | [client.api.chat.emoticons](./Twitch-API:-Chat#clientapichatemoticons) | Get list of every emoticon object |
 | [client.api.chat.endpoints](./Twitch-API:-Chat#clientapichatendpoints) | Get links object to other chat endpoints |
 
+## client.api.chat.badges
+
+Returns a list of users logged into chat.
+
+### Example Request
+
+```javascript
+client.api.chat.chatters('test_user1').then(function (result) {
+    console.log(result);
+}, function (err) {
+    console.log(err);
+});
+```
+
+### Example Response
+
+```json
+{
+  "_links": {},
+  "chatter_count": 5,
+  "chatters": {
+    "moderators": [
+      "schmoopiie",
+      "schmoobot"
+    ],
+    "staff": [],
+    "admins": [],
+    "viewers": [
+      "rafaelmolamazo",
+      "thaija2000",
+      "kthuehue"
+    ]
+  }
+}
+```
 ## client.api.chat.badges
 
 Returns a list of all badges for a chat.
