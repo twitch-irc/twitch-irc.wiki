@@ -11,41 +11,6 @@ Chat is where Twitch users can interact with each other while watching a stream.
 
 ## client.api.chat.badges
 
-Returns a list of users logged into chat.
-
-### Example Request
-
-```javascript
-client.api.chat.chatters('test_user1').then(function (result) {
-    console.log(result);
-}, function (err) {
-    console.log(err);
-});
-```
-
-### Example Response
-
-```json
-{
-  "_links": {},
-  "chatter_count": 5,
-  "chatters": {
-    "moderators": [
-      "schmoopiie",
-      "schmoobot"
-    ],
-    "staff": [],
-    "admins": [],
-    "viewers": [
-      "rafaelmolamazo",
-      "thaija2000",
-      "kthuehue"
-    ]
-  }
-}
-```
-## client.api.chat.badges
-
 Returns a list of all badges for a chat.
 
 ### Example Request
@@ -91,6 +56,42 @@ client.api.chat.badges('test_user1').then(function (result) {
    "_links":{  
       "self":"https://api.twitch.tv/kraken/chat/test_user1/badges"
    }
+}
+```
+
+## client.api.chat.chatters
+
+Returns a list of users logged into chat.
+
+### Example Request
+
+```javascript
+client.api.chat.chatters('test_user1').then(function (result) {
+    console.log(result);
+}, function (err) {
+    console.log(err);
+});
+```
+
+### Example Response
+
+```json
+{
+  "_links": {},
+  "chatter_count": 5,
+  "chatters": {
+    "moderators": [
+      "schmoopiie",
+      "schmoobot"
+    ],
+    "staff": [],
+    "admins": [],
+    "viewers": [
+      "rafaelmolamazo",
+      "thaija2000",
+      "kthuehue"
+    ]
+  }
 }
 ```
 
