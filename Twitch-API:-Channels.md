@@ -118,7 +118,7 @@ client.api.channels.get.editors('test_user1').then(function (result) {
 
 Returns an list of videos ordered by time of creation, starting with the most recent from `:channel`.
 
-### Parameters
+### Additionnal Parameters
 
 <table>
     <thead>
@@ -209,7 +209,7 @@ client.api.channels.get.videos('vanillatv', 10, 0).then(function (result) {
 
 Returns a list of follow objects.
 
-### Parameters
+### Additionnal Parameters
 
 <table>
     <thead>
@@ -332,7 +332,7 @@ Update channel's status or game.
 
 *__Authenticated__*, required scope: `channel_editor`
 
-### Parameters
+### Additionnal Parameters
 
 <table>
     <thead>
@@ -448,7 +448,7 @@ Start commercial on channel.
 
 *__Authenticated__*, required scope: `channel_commercial`
 
-### Parameters
+### Additionnal Parameters
 
 <table>
     <thead>
@@ -486,7 +486,3 @@ client.api.channels.post.commercial('test_user1', 30).then(function (result) {
 ### Errors
 
 `422` if commercial length not allowed.
-
-`900` if channel was not found in the database.
-
-`901` if channel does not have the required scope.
