@@ -4,7 +4,7 @@ Games are categories (e.g. League of Legends, Diablo 3) used by streams and chan
 
 | Endpoint | Description |
 | ---- | --------------- |
-| [client.api.games.get](./Twitch-API:-Blocks#clientapigamesget) | Get games by number of viewers |
+| [client.api.games.get](./Twitch-API:-Games#clientapigamesget) | Get games by number of viewers |
 
 ## client.api.games.get
 
