@@ -46,7 +46,7 @@ Returns a list of games objects sorted by number of current viewers on Twitch, m
 ### Example Request
 
 ```javascript
-client.api.blocks.get(10, 0, false).then(function (result) {
+client.api.games.get(10, 0, false).then(function (result) {
     console.log(result);
 }, function (err) {
     console.log('Error code '+err);
