@@ -14,7 +14,7 @@ Returns a list of blocks objects on `:login`'s block list. List sorted by recenc
 
 *__Authenticated__*, required scope: `user_blocks_read`
 
-### Parameters
+### Additionnal Parameters
 
 <table>
     <thead>
@@ -149,7 +149,3 @@ client.api.blocks.delete('test_user1', 'test_user_troll').then(function (result)
 `404` if `:target` not on `:user`'s block list.
 
 `422` if delete failed.
-
-`900` if channel was not found in the database.
-
-`901` if channel does not have the required scope.
