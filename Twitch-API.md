@@ -9,7 +9,7 @@ The port for the web server can be changed in the configuration, but in the foll
 ## Setup
 
 - [Create a new application on Twitch](http://www.twitch.tv/kraken/oauth2/clients/new).
-- Redirect URI is the callback URL: ``http://127.0.0.1:6511/auth/twitch/callback``
+- Redirect URI should be: ``http://127.0.0.1:6511/auth/twitch/callback``
 - Click Register.
 - Copy the Client ID.
 - Click on New Secret and copy the Client Secret.
