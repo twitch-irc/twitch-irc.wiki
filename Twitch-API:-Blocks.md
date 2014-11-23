@@ -27,6 +27,12 @@ Returns a list of blocks objects on `:login`'s block list. List sorted by recenc
     </thead>
     <tbody>
         <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+        <tr>
             <td><code>limit</code></td>
             <td>optional</td>
             <td>integer</td>
