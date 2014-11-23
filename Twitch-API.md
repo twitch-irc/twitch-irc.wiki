@@ -1,6 +1,6 @@
 # This feature is not available yet, but will be available on the next release of Twitch-IRC.
 
-For a truly full-featured bot, you may want to add [Twitch API](https://github.com/justintv/Twitch-API) supports to it.
+For a full-featured bot, you may want to add [Twitch API](https://github.com/justintv/Twitch-API) supports to it.
 
 Feel free to change ``127.0.0.1`` to your external IP address when your bot goes live. I suggest to use ``127.0.0.1`` if your bot is not done yet and you're the only one testing it.
 
