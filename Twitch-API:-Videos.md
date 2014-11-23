@@ -1,4 +1,4 @@
-# This feature is not available yet, but will be available on the next release of Twitch-IRC.
+# Work in Progress
 
 Videos are broadcasts or chapters owned by a channel. Broadcasts are unedited videos that are saved after a streaming session. Chapters are videos edited from broadcasts by the channel's owner.
 
@@ -11,6 +11,27 @@ Videos are broadcasts or chapters owned by a channel. Broadcasts are unedited vi
 ## client.api.videos.get
 
 Returns a video object.
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>videoId</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Video id you are searching.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
@@ -46,7 +67,7 @@ client.api.videos.get('a328087483').then(function (result) {
 
 Returns a list of videos created in a given time period sorted by number of views, most popular first.
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -88,7 +109,7 @@ Returns a list of videos created in a given time period sorted by number of view
 ### Example Request
 
 ```javascript
-client.api.videos.top('League+of+Legends', 10, 0, 'month').then(function (result) {
+client.api.videos.top(10, 0, 'League+of+Legends', 'month').then(function (result) {
     console.log(result);
 }, function (err) {
     console.log(err);
@@ -132,7 +153,7 @@ client.api.videos.top('League+of+Legends', 10, 0, 'month').then(function (result
 
 Returns an list of videos ordered by time of creation, starting with the most recent from `:channel`.
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -144,6 +165,12 @@ Returns an list of videos ordered by time of creation, starting with the most re
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
         <tr>
             <td><code>limit</code></td>
             <td>optional</td>
