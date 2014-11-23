@@ -5,8 +5,8 @@ Stores and updates information about a channel's block list.
 | Endpoint | Description |
 | ---- | --------------- |
 | [client.api.blocks.get](./Twitch-API:-Blocks#clientapiblocksget) | Get channel's block list |
-| [client.api.blocks.put](./Twitch-API:-Blocks#clientapiblocksput) | Update channel's block list |
-| [client.api.blocks.delete](./Twitch-API:-Blocks#clientapiblocksdelete) | Update channel's block list |
+| [client.api.blocks.put](./Twitch-API:-Blocks#clientapiblocksput) | Add user to channel's block list |
+| [client.api.blocks.delete](./Twitch-API:-Blocks#clientapiblocksdelete) | Remove user from channel's block list |
 
 ## client.api.blocks.get
 
