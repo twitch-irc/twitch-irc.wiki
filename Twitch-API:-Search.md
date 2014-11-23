@@ -12,7 +12,7 @@ Search for channels, streams or games with queries.
 
 Returns a list of channel objects matching the search query.
 
-### Additionnal Parameters
+### Parameters
 
 <table width=100%>
     <thead>
@@ -113,7 +113,7 @@ client.api.search.channels('starcraft', 25, 0).then(function (result) {
 
 Returns a list of stream objects matching the search query.
 
-### Additionnal Parameters
+### Parameters
 
 <table width=100%>
     <thead>
@@ -223,7 +223,7 @@ client.api.search.streams('starcraft', 25, 0, false).then(function (result) {
 
 Returns a list of game objects matching the search query.
 
-### Additionnal Parameters
+### Parameters
 
 <table width=100%>
     <thead>
