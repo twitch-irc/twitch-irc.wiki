@@ -1,4 +1,4 @@
-# This feature is not available yet, but will be available on the next release of Twitch-IRC.
+# Work in Progress
 
 Chat is where Twitch users can interact with each other while watching a stream.
 
@@ -12,6 +12,27 @@ Chat is where Twitch users can interact with each other while watching a stream.
 ## client.api.chat.badges
 
 Returns a list of all badges for a chat.
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
@@ -62,6 +83,27 @@ client.api.chat.badges('test_user1').then(function (result) {
 ## client.api.chat.chatters
 
 Returns a list of users logged into chat.
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
@@ -142,6 +184,27 @@ client.api.chat.emoticons().then(function (result) {
 ## client.api.chat.endpoints
 
 Returns a links object to all other chat endpoints.
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
