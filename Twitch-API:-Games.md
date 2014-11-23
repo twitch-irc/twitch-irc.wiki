@@ -1,4 +1,4 @@
-# This feature is not available yet, but will be available on the next release of Twitch-IRC.
+# Work in Progress
 
 Games are categories (e.g. League of Legends, Diablo 3) used by streams and channels. Games can be searched for by query.
 
