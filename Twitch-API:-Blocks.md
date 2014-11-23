@@ -206,6 +206,6 @@ client.api.blocks.delete('test_user1', 'test_user_troll').then(function (result)
 
 ### Errors
 
-`404` if `:target` not on `:user`'s block list.
+`404` if `target` not on `channel`'s block list.
 
 `422` if delete failed.
