@@ -10,7 +10,7 @@ Stores and updates information about a user's block list.
 
 ## client.api.blocks.get
 
-Returns a list of blocks objects on `:login`'s block list. List sorted by recency, newest first.
+Returns a list of blocks objects on `channel`'s block list. List sorted by recency, newest first.
 
 *__Authenticated__*, required scope: `user_blocks_read`
 
@@ -92,7 +92,7 @@ client.api.blocks.get('test_user1', 25, 0).then(function (result) {
 
 ## client.api.blocks.put
 
-Adds `:target` to `:user`'s block list. `:user` is the authenticated user and `:target` is user to be blocked. Returns a blocks object.
+Adds `target` to `channel`'s block list. `channel` is the authenticated user and `target` is user to be blocked. Returns a blocks object.
 
 *__Authenticated__*, required scope: `user_blocks_edit`
 
@@ -159,7 +159,7 @@ client.api.blocks.put('test_user1', 'test_user_troll').then(function (result) {
 
 ## client.api.blocks.delete
 
-Removes `:target` from `:user`'s block list. `:user` is the authenticated user and `:target` is user to be unblocked.
+Removes `target` from `channel`'s block list. `channel` is the authenticated user and `target` is user to be unblocked.
 
 *__Authenticated__*, required scope: `user_blocks_edit`
 
