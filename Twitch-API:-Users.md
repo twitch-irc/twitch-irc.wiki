@@ -1,4 +1,4 @@
-# This feature is not available yet, but will be available on the next release of Twitch-IRC.
+# Work in Progress
 
 These are members of the Twitch community who have a Twitch account. If broadcasting, they can own a stream that they can broadcast on their channel. If mainly viewing, they might follow or subscribe to channels.
 
@@ -12,6 +12,27 @@ These are members of the Twitch community who have a Twitch account. If broadcas
 ## client.api.users.get
 
 Returns a user object.
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
@@ -46,6 +67,27 @@ client.api.users.get('test_user1').then(function (result) {
 Returns a user object.
 
 *__Authenticated__*, required scope: `user_read`
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
@@ -95,6 +137,12 @@ Returns a list of stream objects that the authenticated user is following.
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
         <tr>
             <td><code>limit</code></td>
             <td>optional</td>
@@ -157,6 +205,12 @@ Returns a list of video objects from channels that the authenticated user is fol
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
         <tr>
             <td><code>limit</code></td>
             <td>optional</td>
