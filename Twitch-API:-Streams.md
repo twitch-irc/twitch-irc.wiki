@@ -1,4 +1,4 @@
-# This feature is not available yet, but will be available on the next release of Twitch-IRC.
+# Work in Progress
 
 Streams are video broadcasts that are currently live. They have a users and are part of a channel.
 
@@ -13,6 +13,27 @@ Streams are video broadcasts that are currently live. They have a users and are 
 ## client.api.streams.channel
 
 Returns a stream object if live.
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
@@ -96,7 +117,7 @@ client.api.streams.channel('test_channel').then(function (result) {
 
 Returns a list of stream objects that are queried by a number of parameters sorted by number of viewers descending.
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -227,7 +248,7 @@ client.api.streams.streams('Diablo+III', 'zisss,voyboy', 25, 0, false, false).th
 
 Returns a list of featured (promoted) stream objects.
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -297,7 +318,7 @@ client.api.streams.featured(25, 0, false).then(function (result) {
 
 Returns a summary of current streams.
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -358,7 +379,7 @@ Returns a list of stream objects that the authenticated user is following.
 
 *__Authenticated__*, required scope: `user_read`
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
