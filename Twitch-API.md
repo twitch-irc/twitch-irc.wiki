@@ -73,8 +73,8 @@ When requesting authorization from users, the scope parameter allows you to spec
 
 ## Register a channel
 
-Now that your bot is fully configured, start it and either add a popup to your website or redirect the channel owners to ``http://127.0.0.1:6511`` (Again, if you use ``127.0.0.1``, the website cannot be accessed remotly)
+You may now send the channel owners to your website on port ``6511``.
 
-When the channel owner visits this website, he will be redirected to Twitch.tv and will have to authorize your application. Once authorized, the bot will manage the tokens by itself. The tokens are stored inside the ``tokens`` collection. Use the [database manager](https://github.com/Schmoopiie/twitch-irc/wiki/Database) if you want to manage it.
+The library will do everything for you. It will store the new tokens for channels in the database and fetch it when you request something from the API.
 
 ![](http://i.imgur.com/lWvBCIm.jpg)
