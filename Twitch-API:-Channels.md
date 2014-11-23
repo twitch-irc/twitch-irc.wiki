@@ -1,4 +1,4 @@
-# This feature is not available yet, but will be available on the next release of Twitch-IRC.
+# Work in Progress
 
 Channels serve as the home location for a user's content. Channels have a stream, can run commercials, store videos, display information and status, and have a customized page including banners and backgrounds.
 
@@ -18,6 +18,27 @@ Channels serve as the home location for a user's content. Channels have a stream
 Returns a channel object of authenticated user. Channel object includes stream key.
 
 *__Authenticated__*, required scope: `channel_read`
+
+### Additionnal Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
@@ -75,9 +96,30 @@ client.api.channels.get.channel('test_user1').then(function (result) {
 
 ## client.api.channels.get.editors
 
-Returns a list of user objects who are editors of `:channel`.
+Returns a list of user objects who are editors of `channel`.
 
 *__Authenticated__*, required scope: `channel_read`
+
+### Additionnal Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
@@ -116,7 +158,7 @@ client.api.channels.get.editors('test_user1').then(function (result) {
 
 ## client.api.channels.get.videos
 
-Returns an list of videos ordered by time of creation, starting with the most recent from `:channel`.
+Returns an list of videos ordered by time of creation, starting with the most recent from `channel`.
 
 ### Additionnal Parameters
 
@@ -130,6 +172,12 @@ Returns an list of videos ordered by time of creation, starting with the most re
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
         <tr>
             <td><code>limit</code></td>
             <td>optional</td>
@@ -154,7 +202,7 @@ Returns an list of videos ordered by time of creation, starting with the most re
 ### Example Request
 
 ```javascript
-client.api.channels.get.videos('vanillatv', 10, 0).then(function (result) {
+client.api.channels.get.videos('vanillatv', 10, 0, false).then(function (result) {
     console.log(result);
 }, function (err) {
     console.log(err);
@@ -222,6 +270,12 @@ Returns a list of follow objects.
     </thead>
     <tbody>
         <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+        <tr>
             <td><code>limit</code></td>
             <td>optional</td>
             <td>integer</td>
@@ -287,7 +341,28 @@ client.api.channels.get.follows('test_user1', 25, 0, 'desc').then(function (resu
 
 ## client.api.channels.get.teams
 
-Returns a list of team objects `:channel` belongs to.
+Returns a list of team objects `channel` belongs to.
+
+### Additionnal Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
@@ -344,6 +419,12 @@ Update channel's status or game.
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
         <tr>
             <td><code>status</code></td>
             <td>optional</td>
@@ -428,6 +509,27 @@ Resets channel's stream key.
 
 *__Authenticated__*, required scope: `channel_stream`
 
+### Additionnal Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+    </tbody>
+</table>
+
 ### Example Request
 
 ```javascript
@@ -460,6 +562,12 @@ Start commercial on channel.
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
         <tr>
             <td><code>length</code></td>
             <td>optional</td>
