@@ -1,4 +1,4 @@
-# This feature is not available yet, but will be available on the next release of Twitch-IRC.
+# Work in Progress
 
 Users can subscribe to channels.
 
@@ -14,7 +14,7 @@ Returns a list of subscription objects sorted by subscription relationship creat
 
 *__Authenticated__*, required scope: `channel_subscriptions`
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -26,6 +26,12 @@ Returns a list of subscription objects sorted by subscription relationship creat
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
         <tr>
             <td><code>limit</code></td>
             <td>optional</td>
@@ -93,9 +99,36 @@ client.api.subscriptions.get('test_channel', 25, 0, 'asc').then(function (result
 
 ## client.api.subscriptions.user
 
-Returns a subscription object which includes the user if that user is subscribed. Requires authentication for `:channel`.
+Returns a subscription object which includes the user if that user is subscribed. Requires authentication for `channel`.
 
 *__Authenticated__*, required scope: `channel_check_subscription`
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+        <tr>
+            <td><code>user</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>User you are searching for.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
@@ -137,9 +170,36 @@ If user is subscribed:
 
 ## client.api.subscriptions.channel
 
-Returns a channel object that user subscribes to. Requires authentication for `:user`.
+Returns a channel object that user subscribes to. Requires authentication for `channel`.
 
 *__Authenticated__*, required scope: `user_subscriptions`
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+        <tr>
+            <td><code>target</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel you want to check subscription.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
