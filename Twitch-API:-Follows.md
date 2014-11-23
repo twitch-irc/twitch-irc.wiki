@@ -1,4 +1,4 @@
-# This feature is not available yet, but will be available on the next release of Twitch-IRC.
+# Work in Progress
 
 Status of follow relationships between users and channels.
 
@@ -16,7 +16,7 @@ Status of follow relationships between users and channels.
 
 Returns a list of follows objects.
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -28,6 +28,12 @@ Returns a list of follows objects.
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
         <tr>
             <td><code>limit</code></td>
             <td>optional</td>
@@ -114,13 +120,13 @@ client.api.follows.get.follows('test_user1', 25, 0, 'desc', 'created_at').then(f
 
 ### Errors
 
-`404` if `:user` does not exist.
+`404` if `channel` does not exist.
 
 ## client.api.follows.get.followers
 
 Returns a list of follow objects.
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -132,6 +138,12 @@ Returns a list of follow objects.
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
         <tr>
             <td><code>limit</code></td>
             <td>optional</td>
@@ -198,7 +210,34 @@ client.api.follows.get.followers('test_user1', 25, 0, 'desc').then(function (res
 
 ## client.api.follows.get.following
 
-Returns `404` if `:user` is not following `:target`. Returns a follow object otherwise.
+Returns `404` if `channel` is not following `target`. Returns a follow object otherwise.
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+        <tr>
+            <td><code>target</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel you want to unblock.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
@@ -212,7 +251,7 @@ client.api.follows.get.following('test_user1', 'test_channel').then(function (re
 
 ### Example Response
 
-`404` if user is not following channel.
+`404` if channel is not following target.
 
 Otherwise,
 
@@ -255,7 +294,7 @@ Returns a list of stream objects that the authenticated user is following.
 
 *__Authenticated__*, required scope: `user_read`
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -267,6 +306,12 @@ Returns a list of stream objects that the authenticated user is following.
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
         <tr>
             <td><code>limit</code></td>
             <td>optional</td>
@@ -317,7 +362,7 @@ Returns a list of video objects from channels that the authenticated user is fol
 
 *__Authenticated__*, required scope: `user_read`
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -329,6 +374,12 @@ Returns a list of video objects from channels that the authenticated user is fol
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
         <tr>
             <td><code>limit</code></td>
             <td>optional</td>
@@ -368,9 +419,36 @@ client.api.follows.get.videos('test_user1', 25, 0).then(function (result) {
 
 ## client.api.follows.put.follows
 
-Adds `:user` to `:target`'s followers. `:user` is the authenticated user's name and `:target` is the name of the channel to be followed.
+Adds `target` to `channel`'s followers. `channel` is the authenticated user's name and `target` is the name of the channel to be followed.
 
 *__Authenticated__*, required scope: `user_follows_edit`
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+        <tr>
+            <td><code>target</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel you want to follow.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
@@ -423,9 +501,36 @@ client.api.follows.put.follows('test_user1', 'test_channel').then(function (resu
 
 ## client.api.follows.delete.follows
 
-Removes `:user` from `:target`'s followers. `:user` is the authenticated user's name and `:target` is the name of the channel to be unfollowed.
+Removes `target` from `channel`'s followers. `channel` is the authenticated user's name and `target` is the name of the channel to be unfollowed.
 
 *__Authenticated__*, required scope: `user_follows_edit`
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+        <tr>
+            <td><code>target</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel you want to remove.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example 
 
