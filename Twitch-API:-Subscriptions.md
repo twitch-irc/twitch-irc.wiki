@@ -10,7 +10,7 @@ Users can subscribe to channels.
 
 ## client.api.subscriptions.get
 
-Returns a list of subscription objects sorted by subscription relationship creation date which contain users subscribed to `:channel`.
+Returns a list of subscription objects sorted by subscription relationship creation date which contain users subscribed to `channel`.
 
 *__Authenticated__*, required scope: `channel_subscriptions`
 
