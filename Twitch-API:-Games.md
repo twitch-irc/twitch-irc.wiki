@@ -10,7 +10,7 @@ Games are categories (e.g. League of Legends, Diablo 3) used by streams and chan
 
 Returns a list of games objects sorted by number of current viewers on Twitch, most popular first.
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
