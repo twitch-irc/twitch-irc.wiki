@@ -1,4 +1,4 @@
-# This feature is not available yet, but will be available on the next release of Twitch-IRC.
+# Work in Progress
 
 Teams are an organization of channels.
 
@@ -65,7 +65,28 @@ client.api.teams.get(25, 0).then(function (result) {
 
 ## client.api.teams.team
 
-Returns a team object for `:team`.
+Returns a team object for `team`.
+
+### Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>team</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Name of the team you are searching.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
