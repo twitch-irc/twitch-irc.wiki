@@ -19,7 +19,7 @@ Returns a channel object of authenticated user. Channel object includes stream k
 
 *__Authenticated__*, required scope: `channel_read`
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -100,7 +100,7 @@ Returns a list of user objects who are editors of `channel`.
 
 *__Authenticated__*, required scope: `channel_read`
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -160,7 +160,7 @@ client.api.channels.get.editors('test_user1').then(function (result) {
 
 Returns an list of videos ordered by time of creation, starting with the most recent from `channel`.
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -257,7 +257,7 @@ client.api.channels.get.videos('vanillatv', 10, 0, false).then(function (result)
 
 Returns a list of follow objects.
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -343,7 +343,7 @@ client.api.channels.get.follows('test_user1', 25, 0, 'desc').then(function (resu
 
 Returns a list of team objects `channel` belongs to.
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -407,7 +407,7 @@ Update channel's status or game.
 
 *__Authenticated__*, required scope: `channel_editor`
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -509,7 +509,7 @@ Resets channel's stream key.
 
 *__Authenticated__*, required scope: `channel_stream`
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -550,7 +550,7 @@ Start commercial on channel.
 
 *__Authenticated__*, required scope: `channel_commercial`
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
