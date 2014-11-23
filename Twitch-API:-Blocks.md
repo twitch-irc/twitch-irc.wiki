@@ -96,6 +96,33 @@ Adds `:target` to `:user`'s block list. `:user` is the authenticated user and `:
 
 *__Authenticated__*, required scope: `user_blocks_edit`
 
+### Additionnal Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+        <tr>
+            <td><code>target</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel you want to block.</td>
+        </tr>
+    </tbody>
+</table>
+
 ### Example Request
 
 ```javascript
@@ -135,6 +162,33 @@ client.api.blocks.put('test_user1', 'test_user_troll').then(function (result) {
 Removes `:target` from `:user`'s block list. `:user` is the authenticated user and `:target` is user to be unblocked.
 
 *__Authenticated__*, required scope: `user_blocks_edit`
+
+### Additionnal Parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Required?</th>
+            <th width="50">Type</th>
+            <th width=100%>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+        <tr>
+            <td><code>target</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel you want to unblock.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Example Request
 
