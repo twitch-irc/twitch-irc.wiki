@@ -14,7 +14,7 @@ Returns a list of blocks objects on `channel`'s block list. List sorted by recen
 
 *__Authenticated__*, required scope: `user_blocks_read`
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -96,7 +96,7 @@ Adds `target` to `channel`'s block list. `channel` is the authenticated user and
 
 *__Authenticated__*, required scope: `user_blocks_edit`
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
@@ -163,7 +163,7 @@ Removes `target` from `channel`'s block list. `channel` is the authenticated use
 
 *__Authenticated__*, required scope: `user_blocks_edit`
 
-### Additionnal Parameters
+### Parameters
 
 <table>
     <thead>
