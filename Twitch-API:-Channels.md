@@ -544,7 +544,7 @@ client.api.channels.delete.streamkey('test_user1').then(function (result) {
 
 `204` if successful.
 
-## api.channels.post.commercial
+## client.api.channels.post.commercial
 
 Start commercial on channel.
 
