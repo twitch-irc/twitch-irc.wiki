@@ -1,4 +1,7 @@
 Channel is now hosting another broadcaster.
+
+**Note**: ``Remains`` can only be seen by the person who changes the hosting.
+
 ```javascript
 /**
  * @params {string} channel
