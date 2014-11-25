@@ -392,6 +392,12 @@ Returns a list of stream objects that the authenticated user is following.
     </thead>
     <tbody>
         <tr>
+            <td><code>channel</code></td>
+            <td>required</td>
+            <td>string</td>
+            <td>Channel name for the request.</td>
+        </tr>
+        <tr>
             <td><code>limit</code></td>
             <td>optional</td>
             <td>integer</td>
@@ -415,7 +421,7 @@ Returns a list of stream objects that the authenticated user is following.
 ### Example Request
 
 ```javascript
-client.api.streams.followed(25, 0, false).then(function (result) {
+client.api.streams.followed('test_user1', 25, 0, false).then(function (result) {
     console.log(result);
 }, function (err) {
     console.log(err);
