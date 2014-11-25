@@ -151,7 +151,7 @@ client.api.videos.top(10, 0, 'League+of+Legends', 'month').then(function (result
 
 ## client.api.videos.channel
 
-Returns an list of videos ordered by time of creation, starting with the most recent from `:channel`.
+Returns an list of videos ordered by time of creation, starting with the most recent from `channel`.
 
 ### Parameters
 
