@@ -78,3 +78,42 @@ You may now send the channel owners to your website on port ``6511``.
 The library will do everything for you. It will store the new tokens for channels in the database and fetch it when you request something from the API.
 
 ![](http://i.imgur.com/lWvBCIm.jpg)
+
+## Using the Twitch API
+
+You may want to check the [Twitch API documentation on GitHub](https://github.com/justintv/Twitch-API/tree/master/v3_resources) to use this feature.
+
+**Parameters**
+
+- ``channel``: {String} Channel name for the request. (Can be null)
+- ``method``: {String} Can be GET, PUT, POST or DELETE.
+- ``path``: {String} Path of the endpoint.
+- ``params``: {Object} Parameters for the request.
+
+Specifying the ``channel`` allows the library to query the database for the oauth token of the channel to place the request. ``channel`` MUST have the required scope for the request.
+
+```javascript
+client.addListener('chat', function (channel, user, message) {
+    if (message.toLowerCase() === '!getblocks') {
+        client.twitch(
+            channel,
+            'GET',
+            '/users/schmoopiie/blocks',
+            {
+                params: {
+                    limit: 5
+                }
+            },
+            function (error, statusCode, response) {
+                if (error) {
+                    console.log(error);
+                    return;
+                }
+                console.log('Status code: ' + statusCode);
+                console.log('Response from Twitch API:');
+                console.log(JSON.stringify(response));
+            }
+        );
+    }
+});
+```
