@@ -1,6 +1,8 @@
 [Home](https://github.com/Schmoopiie/twitch-irc/wiki)
 ---
 - [Contributing](https://github.com/Schmoopiie/twitch-irc/wiki/Contributing)
+- [API](https://github.com/Schmoopiie/twitch-irc/wiki/Twitch-API)
+- [Cronjobs](https://github.com/Schmoopiie/twitch-irc/wiki/Twitch-API)
 - [Database](https://github.com/Schmoopiie/twitch-irc/wiki/Database)
 - [Commands](https://github.com/Schmoopiie/twitch-irc/wiki/Commands)
  - [ban](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Ban)
@@ -58,5 +60,4 @@
  - [twitchnotify](https://github.com/Schmoopiie/twitch-irc/wiki/Event:-Twitchnotify)
  - [unhost](https://github.com/Schmoopiie/twitch-irc/wiki/Event:-Unhost)
  - [usercolor](https://github.com/Schmoopiie/twitch-irc/wiki/Event:-Usercolor)
-- [Twitch API](https://github.com/Schmoopiie/twitch-irc/wiki/Twitch-API)
 - [Changelogs](https://github.com/Schmoopiie/twitch-irc/wiki/Changelogs)
