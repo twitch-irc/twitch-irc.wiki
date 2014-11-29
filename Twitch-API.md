@@ -1,4 +1,4 @@
-# Work in Progress
+# This feature is not available yet.
 
 For a full-featured bot, you may want to add [Twitch API](https://github.com/justintv/Twitch-API) supports to it.
 
