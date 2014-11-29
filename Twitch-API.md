@@ -100,9 +100,7 @@ client.addListener('chat', function (channel, user, message) {
             'GET',
             '/users/schmoopiie/blocks',
             {
-                params: {
-                    limit: 5
-                }
+                limit: 5
             },
             function (error, statusCode, response) {
                 if (error) {
