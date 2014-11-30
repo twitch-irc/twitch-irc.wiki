@@ -95,7 +95,7 @@ Specifying the ``channel`` allows the library to query the database for the oaut
 ```javascript
 client.addListener('chat', function (channel, user, message) {
     if (message.toLowerCase() === '!getblocks') {
-        client.twitch(
+        client.api.twitch(
             channel,
             'GET',
             '/users/schmoopiie/blocks',
