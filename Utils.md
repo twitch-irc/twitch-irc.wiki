@@ -1,4 +1,4 @@
-# This feature is not available yet.
+# These features are not available yet.
 
 - [Cronjobs](./Utils#cronjobs)
 - [Levenshtein](./Utils#levenshtein)
