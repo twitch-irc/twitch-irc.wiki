@@ -3,6 +3,7 @@
 - [Cronjobs](./Utils#cronjobs)
 - [Levenshtein](./Utils#levenshtein)
 - [Raffle](./Utils#raffle)
+- [Symbols](./Utils#symbols)
 - [Uppercase](./Utils#uppercase)
 
 ## Cronjobs
@@ -85,6 +86,25 @@ if (client.utils.raffle.isParticipating('channel_name', 'schmoopiie')) {
 }
 ```
 
+## Symbols
+
+Percentage of a string that is symbol.
+
+**Parameters**
+
+- ``string``: {String} String to analyze.
+
+```javascript
+client.utils.symbols('hello');
+=> 0
+
+client.utils.symbols('ƒ hello ƒ');
+=> 0.23
+
+// Common characters, such as @!.,;=+ etc.. are ignored.
+client.utils.symbols('ßü@!~sb¦?-ð');
+=> 0.37
+```
 ## Uppercase
 
 Percentage of a string that is uppercase.
