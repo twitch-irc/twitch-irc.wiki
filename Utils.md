@@ -9,8 +9,6 @@
 
 Create new cron jobs, start and stop them at will.
 
-**Examples**
-
 ```javascript
 // Create a new cron job..
 var cronJob = client.utils.cronjobs('* * * * * *', function() {
