@@ -1,7 +1,6 @@
 [Home](https://github.com/Schmoopiie/twitch-irc/wiki)
 ---
 - [Contributing](https://github.com/Schmoopiie/twitch-irc/wiki/Contributing)
-- [Cronjobs](https://github.com/Schmoopiie/twitch-irc/wiki/Cronjobs)
 - [Database](https://github.com/Schmoopiie/twitch-irc/wiki/Database)
 - [Commands](https://github.com/Schmoopiie/twitch-irc/wiki/Commands)
  - [ban](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Ban)
