@@ -65,6 +65,9 @@ Simple raffle manager.
 // Add user schmoopiie to channel_name's raffle.
 client.utils.raffle.enter('channel_name', 'schmoopiie');
 
+// Remove user schmoopiie from channel_name's raffle.
+client.utils.raffle.leave('channel_name', 'schmoopiie');
+
 // Picks a random user who entered the raffle for channel_name.
 console.log(client.utils.raffle.pick('channel_name'));
 
