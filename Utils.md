@@ -1,0 +1,83 @@
+# This feature is not available yet.
+
+- [Levenshtein](./Utils#levenshtein)
+- [Raffle](./Utils#raffle)
+- [Uppercase](./Utils#uppercase)
+
+## Levenshtein
+
+The levenshtein distance is a string metric for measuring the difference between two sequences.
+
+**Parameters**
+
+- ``string``: {String} String to compare.
+- ``string``: {String} Second string to compare.
+- ``caseSensitive``: {Boolean} Enable case sensitive. (Default is false)
+
+```javascript
+// Simple comparison..
+client.utils.levenshtein('test string for levenshtein', 'test string for levenshtein');
+=> 0
+
+// Comparison is not case sensitive by default..
+client.utils.levenshtein('test string for levenshtein', 'test STRING for levenshtein');
+=> 0
+
+// Make the comparison case sensitive..
+client.utils.levenshtein('test string for levenshtein', 'test STRING for levenshtein', true);
+=> 6
+
+// Completely different strings..
+client.utils.levenshtein('test string for levenshtein', 'why hello there!');
+=> 22
+
+client.utils.levenshtein('test string for levenshtein', 'test string');
+=> 16
+```
+
+## Raffle
+
+Simple raffle manager.
+
+```javascript
+// Add user schmoopiie to channel_name's raffle.
+client.utils.raffle.enter('channel_name', 'schmoopiie');
+
+// Picks a random user who entered the raffle for channel_name.
+console.log(client.utils.raffle.pick('channel_name'));
+
+// Reset the raffle for channel_name.
+client.utils.raffle.reset('channel_name');
+
+// Returns how many people entered the raffle.
+console.log(client.utils.raffle.count('channel_name'));
+
+// Check if user schmoopiie is participating in channel_name's raffle.
+if (client.utils.raffle.isParticipating('channel_name', 'schmoopiie')) {
+    console.log('Yep, the user is participating!');
+} else {
+    console.log('Nope, the user is not participating!');
+}
+```
+
+## Uppercase
+
+Percentage of a string that is uppercase.
+
+**Parameters**
+
+- ``string``: {String} The string to analyze.
+
+```javascript
+client.utils.uppercase('hello');
+=> 0
+
+client.utils.uppercase('HELLO');
+=> 1
+
+client.utils.uppercase('heLLo');
+=> 0.4
+
+client.utils.uppercase('Schmoopiie@gmail.com');
+=> 0.05
+```
