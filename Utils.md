@@ -66,7 +66,7 @@ Percentage of a string that is uppercase.
 
 **Parameters**
 
-- ``string``: {String} The string to analyze.
+- ``string``: {String} String to analyze.
 
 ```javascript
 client.utils.uppercase('hello');
