@@ -2,7 +2,7 @@
 
 Create new cron jobs, start and stop them at will.
 
-## Examples
+**Examples**
 
 ```javascript
 // Create a new cron job..
