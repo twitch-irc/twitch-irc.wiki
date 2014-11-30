@@ -118,8 +118,8 @@ client.addListener "chat", (channel, user, message) ->
 
 ## Features
 
-- [Bunch of functions to make your life easier](https://github.com/Schmoopiie/twitch-irc/wiki/Utils).
 - [Database management system](https://github.com/Schmoopiie/twitch-irc/wiki/Database).
+- [Functions to make your life easier](https://github.com/Schmoopiie/twitch-irc/wiki/Utils).
 - Gracefully reconnects to server.
 - Supports IRCv3 tags.
 - [Supports all Twitch events](https://github.com/Schmoopiie/twitch-irc/wiki/Events).
