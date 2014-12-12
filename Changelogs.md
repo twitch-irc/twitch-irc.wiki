@@ -10,9 +10,9 @@
 * New command to [send a RAW message to the server](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Raw).
 * New logger level called ``info``, it can be disabled with debugIgnore.
 * Rejoin all channels if the client gets disconnected.
-* Returning mod and broadcaster in the special array of the user object. ([See configuration](https://github.com/Schmoopiie/twitch-irc/wiki/User-object))
+* Returning mod and broadcaster in the special array of the user object. ([See documentation](https://github.com/Schmoopiie/twitch-irc/wiki/User-object))
 * Start and stop a [cron job](https://github.com/Schmoopiie/twitch-irc/wiki/Utils#cronjobs) whenever you want.
-* Supports any [Twitch API](https://github.com/justintv/twitch-api) calls and OAuth 2.0. ([See configuration](https://github.com/Schmoopiie/twitch-irc/wiki/Twitch-API))
+* Supports any [Twitch API](https://github.com/justintv/twitch-api) calls and OAuth 2.0. ([See documentation](https://github.com/Schmoopiie/twitch-irc/wiki/Twitch-API))
 
 ##v1.0.4
 * Check for updates. ([See configuration](https://github.com/Schmoopiie/twitch-irc/wiki#configuration))
