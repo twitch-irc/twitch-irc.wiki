@@ -11,5 +11,5 @@ client.raw('TWITCHCLIENT 4');
 
 **Coffeescript**
 ```coffeescript
-client.say "TWITCHCLIENT 4"
+client.raw "TWITCHCLIENT 4"
 ```
