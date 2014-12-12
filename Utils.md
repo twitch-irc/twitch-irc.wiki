@@ -1,5 +1,3 @@
-# These features are not available yet.
-
 - [Cronjobs](./Utils#cronjobs)
 - [Levenshtein](./Utils#levenshtein)
 - [Raffle](./Utils#raffle)
