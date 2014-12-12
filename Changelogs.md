@@ -2,6 +2,7 @@
 * Bunch of [new utils](https://github.com/Schmoopiie/twitch-irc/wiki/Utils) for a faster bot development.
 * Change the database directory name by setting ``data`` in your options, as shown on the [Twitch API example](https://github.com/Schmoopiie/twitch-irc/wiki/Twitch-API).
 * Client can be called with no options at all.
+* Database folder will not be created unless you are using this feature.
 * If no server is set in the options, the client will try to find a server available before connecting.
 * Gracefully reconnect to Twitch if they send a request to reconnect.
 * Ignoring the ``identity`` field in the options will connect the client as anonymous.
