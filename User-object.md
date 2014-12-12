@@ -10,4 +10,4 @@ The user object is providing you all the informations sent by JTV when a user is
 
 **Notice**
 
-When an event returns _username_ as a parameter, it means that only the username (string) is being returned.
+When an event returns _username_ as a parameter, it means that only the username (string) is being returned, not an object.
