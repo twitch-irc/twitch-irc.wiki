@@ -27,6 +27,14 @@ setTimeout(function(){
 }, 13000);
 ```
 
+**Predefined scheduling definitions**
+* Seconds: 0-59
+* Minutes: 0-59
+* Hours: 0-23
+* Day of Month: 1-31
+* Months: 0-11
+* Day of Week: 0-6
+
 ## Levenshtein
 
 The levenshtein distance is a string metric for measuring the difference between two sequences.
