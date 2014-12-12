@@ -6,6 +6,7 @@
  - [ban](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Ban)
  - [clear](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Clear)
  - [commercial](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Commercial)
+ - [disconnect](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Disconnect)
  - [host](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Host)
  - [join](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Join)
  - [mods](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Mods)
