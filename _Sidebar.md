@@ -12,6 +12,7 @@
  - [mod](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Mod)
  - [part](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Part)
  - [ping](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Ping)
+ - [raw](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Raw)
  - [r9kbetaoff](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-R9kbetaoff)
  - [r9kbeta](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-R9kbeta)
  - [say](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Say)
