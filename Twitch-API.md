@@ -1,6 +1,6 @@
 For a full-featured bot, you may want to add [Twitch API](https://github.com/justintv/Twitch-API) supports to it.
 
-Change ``127.0.0.1`` to your external IP address when your bot is no longer in production. If you have any issues while using your external IP address, try with ``0.0.0.0``.
+Change ``127.0.0.1`` to your external IP address when your bot is no longer in production. If you have any issues while using your external IP address, try with ``0.0.0.0``, otherwise it has to be a firewall issue.
 
 The port for the web server can be changed in the configuration, but in the following example, we will be using ``6511``.
 
