@@ -5,6 +5,8 @@ Command | Description
 [ban](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Ban) | Ban user on a channel.
 [clear](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Clear) | Clear all messages on a channel.
 [commercial](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Commercial) | Run commercial on a channel for X seconds.
+[connect](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Connect) | Connect to server.
+[disconnect](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Disconnect) | Disconnect from server.
 [host](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Host) | Host a channel.
 [join](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Join) | Join a channel.
 [mods](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Mods) | Get all the mods on a channel.
