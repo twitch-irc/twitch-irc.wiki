@@ -1,6 +1,6 @@
 ##v1.1.0
 * Bunch of [new utils](https://github.com/Schmoopiie/twitch-irc/wiki/Utils) for a faster bot development.
-* Change the database directory name by setting ``data`` in your options, as shown on the [Twitch API example](https://github.com/Schmoopiie/twitch-irc/wiki/Twitch-API).
+* Change the database directory name by setting ``database`` in your options, as shown on the [Twitch API example](https://github.com/Schmoopiie/twitch-irc/wiki/Twitch-API).
 * Client can be called with no options at all.
 * Database folder will not be created unless you are using this feature.
 * If no server is set in the options, the client will try to find a server available before connecting, which will prevent unwanted disconnections.
