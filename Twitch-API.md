@@ -1,5 +1,3 @@
-# This feature is not available yet.
-
 For a full-featured bot, you may want to add [Twitch API](https://github.com/justintv/Twitch-API) supports to it.
 
 Change ``127.0.0.1`` to your external IP address when your bot is no longer in production.
