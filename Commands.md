@@ -11,6 +11,7 @@ Command | Description
 [mod](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Mod) | Mod user on a channel.
 [part](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Part) | Leave a channel.
 [ping](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Ping) | Send a PING to the server.
+[raw](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Raw) | Send a RAW message to the server.
 [r9kbetaoff](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-R9kbetaoff) | Disable R9KBeta on a channel.
 [r9kbeta](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-R9kbeta) | Enable R9KBeta on a channel.
 [say](https://github.com/Schmoopiie/twitch-irc/wiki/Command:-Say) | Say something on a channel.
