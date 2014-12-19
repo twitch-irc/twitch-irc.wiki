@@ -2,7 +2,7 @@ The user object is providing you all the informations sent by JTV when a user is
 
 **Informations**
 * user.username: {string} Username
-* user.special: {array} Can be staff, admin, broadcaster, subscriber, turbo and mod*.
+* user.special: {array} Can be staff, admin, broadcaster, global_mod, moderator*, subscriber and turbo.
 * user.color: {string} Color of the username
 * user.emote: {array} List of emotes available to this user
 
