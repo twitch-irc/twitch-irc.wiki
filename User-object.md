@@ -6,7 +6,7 @@ The user object is providing you all the informations sent by JTV when a user is
 * user.color: {string} Color of the username
 * user.emote: {array} List of emotes available to this user
 
-*mod: Moderator status will be detected after joining a channel and may take up to 30-45 seconds (like the chat on [twitch.tv](http://www.twitch.tv)).
+*moderator: Moderator status will be detected after joining a channel and may take up to 30-45 seconds (like the chat on [twitch.tv](http://www.twitch.tv)).
 
 **Notice**
 
