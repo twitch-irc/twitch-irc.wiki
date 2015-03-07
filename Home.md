@@ -3,6 +3,6 @@
 http://www.schmoopiie.com/docs/twitch-irc/
 
 
-### Contribute to the documentation here:
+### Contribute to the documentation:
 
 https://github.com/twitch-irc/documentation
