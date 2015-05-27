@@ -1,6 +1,6 @@
 ### Documentation is available here:
 
-http://www.schmoopiie.com/docs/twitch-irc/
+http://www.twitch-irc.com/docs/twitch-irc/
 
 
 ### Contribute to the documentation:
